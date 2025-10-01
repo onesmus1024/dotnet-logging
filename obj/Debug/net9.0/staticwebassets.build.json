@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "gujGICjCqYLMSQsHB9jWQqLszc5SG7WwKaxvZWtXlYE=",
+  "Source": "dotnet-logging",
+  "BasePath": "_content/dotnet-logging",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
